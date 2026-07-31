@@ -390,19 +390,20 @@
         </p>
         
         <div class="hero-buttons" style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
-            <!-- Botón de Order Online enlazado a Bitly y con CSS 100% en línea -->
-            <a href="https://www.barncafe.online/ordering/?facebook=true&restaurant_uid=39334a7a-0151-4db9-a74a-e614a2b6a7a4&company_uid=171bcef6-90ce-43a1-899c-dc09499c7ab5" 
-               target="_blank" 
-               rel="noopener noreferrer" 
-               class="btn-order-online"
-               style="display: inline-flex; align-items: center; justify-content: center; background-color: #4A3320; color: #ffffff; padding: 14px 32px; font-size: 16px; font-weight: 600; font-family: inherit; text-decoration: none; border-radius: 8px; border: none; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.2s ease-in-out;"
-               onmouseover="this.style.opacity='0.88'" 
-               onmouseout="this.style.opacity='1'">
+            <!-- Botón de Order Online (GloriaFood / Oracle) con estilos personalizados en línea -->
+            <span class="glf-button" 
+                  data-glf-cuid="171bcef6-90ce-43a1-899c-dc09499c7ab5" 
+                  data-glf-ruid="39334a7a-0151-4db9-a74a-e614a2b6a7a4"
+                  style="display: inline-flex; align-items: center; justify-content: center; background-color: #4A3320; color: #ffffff; padding: 14px 32px; font-size: 16px; font-weight: 600; font-family: inherit; text-decoration: none; border-radius: 8px; border: none; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.2s ease-in-out;"
+                  onmouseover="this.style.opacity='0.88'" 
+                  onmouseout="this.style.opacity='1'">
                 Order Online
-            </a>
+            </span>
+
+            <!-- Script oficial para activar el modal de pedidos -->
+            <script src="https://www.fbgcdn.com/embedder/js/ewm2.js" defer async></script>
 
             <div id="hero-reservations-wrapper" style="display: none;">
-                <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
                 <script src="https://menutech.xyz/menutechUI.min.js"></script>
                 <menutech-reservations id="hero-reservations" cuid="0000000" ruid="0000000" background="#7B8A4D" color="#ffffff" data-glf-cuid="0000000" data-glf-ruid="0000000" data-glf-reservation="true"></menutech-reservations>
             </div>
