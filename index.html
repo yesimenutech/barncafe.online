@@ -374,7 +374,7 @@
         </div>
     </nav>
 
-    <header class="hero" id="hero-section" style="text-align: center; padding: 40px 20px;">
+   <header class="hero" id="hero-section" style="text-align: center; padding: 40px 20px;">
     <div class="hero-content">
         <div class="hero-logo-container">
             <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,dpr_auto,w_250/v1784843026/TheBarnCafeLOGO_xev5kx.png" id="hero-logo" alt="The Barn Cafe Logo" class="hero-logo" width="120" height="120" style="display: inline-block;">
@@ -390,20 +390,22 @@
         </p>
         
         <div class="hero-buttons" style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
-<span class="glf-button" 
-      data-glf-cuid="171bcef6-90ce-43a1-899c-dc09499c7ab5" 
-      data-glf-ruid="39334a7a-0151-4db9-a74a-e614a2b6a7a4"
-      style="display: inline-flex; align-items: center; justify-content: center; background-color: #4A3320; color: #ffffff; padding: 14px 32px; font-size: 16px; font-weight: 600; font-family: inherit; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.2s ease-in-out;"
-      onmouseover="this.style.opacity='0.88'" 
-      onmouseout="this.style.opacity='1'">
-    Order Online
-</span>
+            <!-- Botón de Order Online -->
+            <span class="glf-button" 
+                  data-glf-cuid="171bcef6-90ce-43a1-899c-dc09499c7ab5" 
+                  data-glf-ruid="39334a7a-0151-4db9-a74a-e614a2b6a7a4"
+                  style="display: inline-flex; align-items: center; justify-content: center; background-color: #4A3320; color: #ffffff; padding: 14px 32px; font-size: 16px; font-weight: 600; font-family: inherit; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); transition: opacity 0.2s ease-in-out;"
+                  onmouseover="this.style.opacity='0.88'" 
+                  onmouseout="this.style.opacity='1'">
+                Order Online
+            </span>
 
-<!-- Script que hace funcionar la ventana emergente -->
-<script src="https://www.fbgcdn.com/embedder/js/ewm2.js" defer async></script>
+            <!-- Scripts necesarios para activar el menú y la integración con Menutech -->
+            <script src="https://www.fbgcdn.com/embedder/js/ewm2.js" defer async></script>
+            <script src="https://menutech.xyz/menutechUI.min.js"></script>
 
+            <!-- Módulo de reservaciones -->
             <div id="hero-reservations-wrapper" style="display: none;">
-                <script src="https://menutech.xyz/menutechUI.min.js"></script>
                 <menutech-reservations id="hero-reservations" cuid="0000000" ruid="0000000" background="#7B8A4D" color="#ffffff" data-glf-cuid="0000000" data-glf-ruid="0000000" data-glf-reservation="true"></menutech-reservations>
             </div>
         </div>
